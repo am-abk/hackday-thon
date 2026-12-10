@@ -1,2 +1,25 @@
+# Python Environment & Cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project-Specific Cache
+.parse_cache/
+
+#Environment Variables
 .env
-node_modules
+
+/parsed_docs
+
+#Node Modules
+node_modules/
+
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Django local data
+media/
+db.sqlite3

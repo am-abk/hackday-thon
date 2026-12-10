@@ -1,0 +1,14 @@
+pymupdf
+pdfplumber
+qdrant-client
+sentence-transformers<3.0.0
+transformers<5.0.0
+llama-index-core
+llama-index-embeddings-huggingface
+google-genai
+langchain
+langchain-google-genai
+python-dotenv
+streamlit
+djangorestframework
+django==5.2.13
